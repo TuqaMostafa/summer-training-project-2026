@@ -1,0 +1,587 @@
+﻿.supervisor-home {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.supervisor-welcome {
+    display: block;
+    margin-bottom: 30px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #444444;
+}
+
+.supervisor-section-title {
+    display: block;
+    margin-bottom: 20px;
+    font-family: 'Alyamama', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #2020C9;
+}
+
+
+.supervisor-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 45px;
+}
+
+.supervisor-stat-card {
+    min-height: 155px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: 1px solid #658FEB;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.supervisor-stat-title {
+    display: block;
+    margin-bottom: 8px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222222;
+}
+
+.supervisor-stat-number {
+    display: block;
+    font-family: 'Alyamama', sans-serif;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 1;
+    color: #658FEB;
+}
+
+
+.supervisor-progress-section {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.supervisor-progress-info {
+    display: block;
+    margin-bottom: 12px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 13px;
+    color: #777777;
+}
+
+
+.supervisor-progress {
+    width: 100%;
+    height: 25px;
+    background-color: #EEF3FF;
+    border: 1px solid #658FEB;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.supervisor-progress-fill {
+    height: 100%;
+    background-color: #658FEB;
+    border-radius: 10px 0 0 10px;
+    transition: width 0.3s ease;
+}
+@media (max-width: 900px) {
+
+    .supervisor-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .supervisor-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .supervisor-stat-number {
+        font-size: 60px;
+    }
+}
+
+.supervisor-profile-page {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: right;
+}
+
+    .supervisor-profile-page > h2 {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 35px;
+    }
+
+.supervisor-profile-section {
+    width: 94%;
+    margin-right: 4%;
+    margin-left: auto;
+    margin-bottom: 55px;
+}
+
+    .supervisor-profile-section > h3 {
+        text-align: center;
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+.supervisor-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px 18px;
+    direction: rtl;
+}
+
+.supervisor-profile-field {
+    width: 100%;
+    direction: rtl;
+}
+
+    .supervisor-profile-field > label {
+        display: block;
+        margin-bottom: 7px;
+        font-family: 'Noto Sans Arabic', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: #222222;
+    }
+
+    .supervisor-profile-field > input {
+        width: 100% !important;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+.supervisor-profile-login {
+    width: 33.333%;
+    margin: 0 auto;
+    direction: rtl;
+}
+
+    .supervisor-profile-login > label {
+        display: block;
+        margin-bottom: 7px;
+        text-align: right;
+        font-family: 'Noto Sans Arabic', sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .supervisor-profile-login > input {
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+.supervisor-profile-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+    .supervisor-profile-buttons input[type="submit"] {
+        width: auto;
+        padding: 9px 18px;
+    }
+
+
+@media (max-width: 1000px) {
+
+    .supervisor-profile-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .supervisor-profile-login {
+        width: 50%;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .supervisor-profile-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .supervisor-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .supervisor-profile-login {
+        width: 100%;
+    }
+}
+
+.supervisor-panel-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: right;
+}
+
+    .supervisor-panel-page > h2 {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 40px;
+    }
+
+
+    .supervisor-panel-page > h3 {
+        text-align: center;
+        font-size: 23px;
+        margin-top: 35px;
+        margin-bottom: 25px;
+        color: #2020C9;
+    }
+
+    .supervisor-panel-page > h4 {
+        text-align: center;
+        font-size: 18px;
+        margin-top: 25px;
+        margin-bottom: 18px;
+    }
+
+
+    .supervisor-panel-page > hr {
+        margin: 45px 0;
+        border: 0;
+        border-top: 1px solid #658FEB;
+    }
+
+
+
+    .supervisor-panel-page input[type="text"],
+    .supervisor-panel-page input[type="date"],
+    .supervisor-panel-page textarea,
+    .supervisor-panel-page select {
+        box-sizing: border-box;
+        font-family: 'Noto Sans Arabic', sans-serif;
+    }
+
+    .supervisor-panel-page input[type="text"],
+    .supervisor-panel-page input[type="date"],
+    .supervisor-panel-page textarea {
+        max-width: 100%;
+    }
+
+
+    .supervisor-panel-page input[type="submit"] {
+        width: auto;
+        padding: 8px 18px;
+        margin: 5px 3px;
+        font-size: 13px;
+    }
+
+
+    .supervisor-panel-page .panel-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+
+
+    .supervisor-panel-page span[id*="Count"] {
+        font-family: 'Alyamama', sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        color: #658FEB;
+    }
+
+
+
+    .supervisor-panel-page .table-container {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        margin-top: 20px;
+    }
+
+    .supervisor-panel-page table {
+        width: 100%;
+        min-width: 900px;
+    }
+
+    .supervisor-panel-page th {
+        background-color: #2020C9;
+        color: #FFFFFF;
+        font-family: 'Noto Sans Arabic', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        text-align: center;
+    }
+
+
+    .supervisor-panel-page td {
+        font-family: 'Noto Sans Arabic', sans-serif;
+        font-size: 13px;
+        text-align: center;
+        vertical-align: middle;
+    }
+
+
+        .supervisor-panel-page td input[type="text"],
+        .supervisor-panel-page td textarea,
+        .supervisor-panel-page td select {
+            width: 100% !important;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        .supervisor-panel-page td input[type="submit"] {
+            padding: 6px 12px;
+            font-size: 12px;
+        }
+
+    .supervisor-panel-page table[id*="RadioProjectNumber"] {
+        width: auto;
+        margin: 0 auto;
+    }
+
+        .supervisor-panel-page table[id*="RadioProjectNumber"] td {
+            border: none;
+            padding: 5px 12px;
+        }
+
+
+    .supervisor-panel-page span {
+        font-family: 'Noto Sans Arabic', sans-serif;
+        line-height: 1.7;
+    }
+
+
+
+@media (max-width: 768px) {
+
+    .supervisor-panel-page {
+        width: 100%;
+    }
+
+        .supervisor-panel-page > h2 {
+            font-size: 27px;
+        }
+
+        .supervisor-panel-page > h3 {
+            font-size: 21px;
+        }
+
+        .supervisor-panel-page input[type="submit"] {
+            margin: 4px 2px;
+        }
+
+        .supervisor-panel-page table {
+            min-width: 900px;
+        }
+}
+
+.supervisor-table-container {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+    .supervisor-table-container table {
+        width: max-content !important;
+        min-width: 100%;
+        direction: rtl;
+    }
+
+    .supervisor-table-container th,
+    .supervisor-table-container td {
+        white-space: nowrap;
+        vertical-align: middle;
+    }
+
+        .supervisor-table-container td input,
+        .supervisor-table-container td textarea,
+        .supervisor-table-container td select {
+            max-width: 250px;
+            box-sizing: border-box;
+        }
+
+
+.supervisor-add-interns-table {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 25px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    direction: rtl;
+}
+
+    .supervisor-add-interns-table table {
+        width: max-content !important;
+        min-width: 1500px;
+        direction: rtl;
+    }
+
+    .supervisor-add-interns-table th {
+        min-width: 120px;
+        padding: 12px 10px;
+        white-space: nowrap;
+        background-color: #2020C9;
+        color: #FFFFFF;
+        font-family: 'Noto Sans Arabic', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .supervisor-add-interns-table td {
+        min-width: 120px;
+        padding: 10px;
+        vertical-align: top;
+        text-align: center;
+    }
+
+        .supervisor-add-interns-table td input[type="text"],
+        .supervisor-add-interns-table td input[type="date"],
+        .supervisor-add-interns-table td select {
+            width: 110px !important;
+            max-width: 200px;
+            box-sizing: border-box;
+        }
+        .supervisor-add-interns-table td input[id*="TextAddEmail"],
+        .supervisor-add-interns-table td input[id*="TextAddSupervisorEmail"] {
+            width: 220px !important;
+            max-width: 220px;
+        }
+.success-message {
+    display: block;
+    margin-top: 8px;
+    color: #198754 !important;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.requirements-management {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 50px;
+    text-align: right;
+}
+
+
+
+    .requirements-management table[id*="RadioProjectNumber"] {
+        width: auto;
+        margin: 15px auto 25px;
+    }
+
+        .requirements-management table[id*="RadioProjectNumber"] td {
+            border: none;
+            padding: 5px 12px;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+
+
+.requirement-form {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 25px 30px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: 1px solid #658FEB;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+    .requirement-form label {
+        display: block;
+        margin-bottom: 7px;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .requirement-form input[type="text"],
+    .requirement-form textarea {
+        width: 100% !important;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+
+
+    .requirement-form .validation-message {
+        display: block;
+        margin-top: 5px;
+    }
+
+
+.requirements-management > table[id*="GridRequirements"] {
+    width: max-content !important;
+    min-width: 100%;
+    margin-top: 25px;
+    direction: rtl;
+}
+
+    .requirements-management > table[id*="GridRequirements"] th,
+    .requirements-management > table[id*="GridRequirements"] td {
+        vertical-align: middle;
+    }
+
+    .requirements-management > table[id*="GridRequirements"] td {
+        white-space: normal;
+    }
+
+
+
+        .requirements-management > table[id*="GridRequirements"]
+        td input[type="text"],
+        .requirements-management > table[id*="GridRequirements"]
+        td textarea {
+            width: 100% !important;
+            max-width: 350px;
+            box-sizing: border-box;
+        }
+
+
+    .requirements-management > table[id*="GridRequirements"]
+    .validation-message {
+        display: block;
+        margin-top: 5px;
+    }
+
+
+@media (max-width: 768px) {
+
+    .requirement-form {
+        padding: 20px;
+    }
+
+    .requirements-management > table[id*="GridRequirements"] {
+        min-width: 750px;
+    }
+
+    .requirements-management table[id*="RadioProjectNumber"] td {
+        padding: 5px 8px;
+    }
+}

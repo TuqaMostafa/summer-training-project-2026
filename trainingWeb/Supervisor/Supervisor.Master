@@ -1,0 +1,106 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Supervisor.master.cs" Inherits ="tuqa13724App.trainingWeb.Supervisor.Supervisor" %>
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title><%: Page.Title %></title>
+
+    <asp:PlaceHolder runat="server">
+        <%: Scripts.Render("~/bundles/modernizr") %>
+    </asp:PlaceHolder>
+
+    <webopt:BundleReference runat="server" Path="~/Content/css" />
+
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+       <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Alyamama:wght@300;400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link href="<%= ResolveUrl("~/Content/site-style.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/Content/supervisor-style.css") %>" rel="stylesheet" />
+
+</head>
+<body>
+    <form id="form1" runat="server">
+        
+        <asp:ScriptManager runat="server">
+            <Scripts>
+                <%--To learn more about bundling scripts in ScriptManager see https://go.microsoft.com/fwlink/?LinkID=301884 --%>
+                <%--Framework Scripts--%>
+                <asp:ScriptReference Name="MsAjaxBundle" />
+                <asp:ScriptReference Name="jquery" />
+                <asp:ScriptReference Name="bootstrap" />
+                <asp:ScriptReference Name="WebForms.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebForms.js" />
+                <asp:ScriptReference Name="WebUIValidation.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebUIValidation.js" />
+                <asp:ScriptReference Name="MenuStandards.js" Assembly="System.Web" Path="~/Scripts/WebForms/MenuStandards.js" />
+                <asp:ScriptReference Name="GridView.js" Assembly="System.Web" Path="~/Scripts/WebForms/GridView.js" />
+                <asp:ScriptReference Name="DetailsView.js" Assembly="System.Web" Path="~/Scripts/WebForms/DetailsView.js" />
+                <asp:ScriptReference Name="TreeView.js" Assembly="System.Web" Path="~/Scripts/WebForms/TreeView.js" />
+                <asp:ScriptReference Name="WebParts.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebParts.js" />
+                <asp:ScriptReference Name="Focus.js" Assembly="System.Web" Path="~/Scripts/WebForms/Focus.js" />
+                <asp:ScriptReference Name="WebFormsBundle" />
+                <%--Site Scripts--%>
+            </Scripts>
+        </asp:ScriptManager>
+
+      <div class="site-navbar">
+    <div class="site-navbar-container">
+
+        <a class="site-brand"
+           runat="server"
+           href="~/trainingWeb/Supervisor/Home.aspx">
+            إدارة التدريب
+        </a>
+
+        <nav class="site-nav">
+
+            <a runat="server"
+               href="~/trainingWeb/Supervisor/Home.aspx">
+                الرئيسية
+            </a>
+
+            <a runat="server"
+               href="~/trainingWeb/Supervisor/SupervisorInterns.aspx">
+                المتدربين
+            </a>
+            <a runat="server"
+               href="~/trainingWeb/Supervisor/SupervisorProjects.aspx">
+                المشاريع
+            </a>
+
+            <a runat="server"
+               href="~/trainingWeb/Supervisor/MyProfile.aspx">
+                معلوماتي
+            </a>
+           
+            <a runat="server"
+               href="~/trainingWeb/Supervisor/AboutSupervisor.aspx">
+                حول الموقع
+            </a>
+        </nav>
+
+    </div>
+</div>
+         
+     <div class="container body-content">
+
+    <asp:ContentPlaceHolder ID="MainContent" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <hr />
+
+    <footer class="site-footer">
+        <p>&copy; <%: DateTime.Now.Year %> - نظام التدريب</p>
+    </footer>
+
+</div>
+    </form>
+</body>
+ 
+</html>
